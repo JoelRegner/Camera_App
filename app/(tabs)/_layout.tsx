@@ -1,8 +1,8 @@
 import { Tabs } from 'expo-router';
 import React from 'react';
+import { Image } from 'react-native';
 
 import { HapticTab } from '@/components/haptic-tab';
-import { IconSymbol } from '@/components/ui/icon-symbol';
 import { Colors } from '@/constants/theme';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 
@@ -17,17 +17,29 @@ export default function TabLayout() {
         tabBarButton: HapticTab,
       }}>
       <Tabs.Screen
-        name="index"
+        name="Galleria"
         options={{
-          title: 'Home',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+          title: 'Galleria',
+          tabBarIcon: () => (
+            <Image 
+              source={require('@/assets/images/Galleria_Kuvake.jpg')} 
+              style={{ width: 28, height: 28, borderRadius: 4 }}
+              resizeMode="cover"
+            />
+          ),
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="Kamera"
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          title: 'Kamera',
+          tabBarIcon: () => (
+            <Image 
+              source={require('@/assets/images/Kamera_Kuvake.jpg')} 
+              style={{ width: 28, height: 28, borderRadius: 4 }}
+              resizeMode="cover"
+            />
+          ),
         }}
       />
     </Tabs>
