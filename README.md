@@ -1,6 +1,6 @@
 Käytetyt teknologiat:
-- expo-camera
-- expo-file-system
-- expo-router
-- expo-haptics
-- expo-image
+- expo-camera. Kamera jolla pystyi ottaa kuvat
+- expo-file-system. Tänne tallennettiin otetut kuvat.
+- expo-router. Navigaatio
+- expo-haptics. Painikkeet
+- expo-image. Kuvanäyttö
